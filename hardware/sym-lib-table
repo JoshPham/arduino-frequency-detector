@@ -1,0 +1,10 @@
+(sym_lib_table
+  (version 7)
+  (lib
+    (name "Custom Sensors")
+    (type "KiCad")
+    (uri "${KIPRJMOD}/Custom Sensors.kicad_sym")
+    (options "")
+    (descr "Custom sensor symbols")
+  )
+)
