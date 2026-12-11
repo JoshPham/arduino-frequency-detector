@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# KiCad temporary and local files
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+*.bak
+
+# Build files
+build/
+.pio/
+
+# Editor settings
+.vscode/
